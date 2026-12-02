@@ -25,7 +25,7 @@ jobs:
         uses: actions/setup-node@v6
         with:
           node-version: ${{ matrix.node }}
-      - uses: pnpm/action-setup@v6
+      - uses: pnpm/action-setup@v6.0.9
         name: Install pnpm
         with:
             version: 10
@@ -77,7 +77,7 @@ jobs:
           # trusted publishing (npm >= 11.5.1).
           node-version: 26
           registry-url: https://registry.npmjs.org/
-      - uses: pnpm/action-setup@v6
+      - uses: pnpm/action-setup@v6.0.9
         name: Install pnpm
         with:
           version: 10
